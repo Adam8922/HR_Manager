@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{42813581-295F-4FAA-93B4-DE2318484AEB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>HR_Manager</RootNamespace>
+    <AssemblyName>HR_Manager</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Add_Job.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Add_Job.Designer.cs">
+      <DependentUpon>Add_Job.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DatabaseConfig.cs" />
+    <Compile Include="Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Departments.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Departments.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HR_ManagerDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HR_ManagerDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HR_ManagerDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HR_ManagerDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="View_Application.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View_Application.Designer.cs">
+      <DependentUpon>View_Application.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR_Applications_Table.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HR_Applications_Table.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HR_ManagerDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HR_ManagerDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HR_Applications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR_Applications.Designer.cs">
+      <DependentUpon>HR_Applications.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR_Interviews.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR_Interviews.Designer.cs">
+      <DependentUpon>HR_Interviews.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HR_ManagerDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HR_ManagerDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HR_ManagerDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HR_ManagerDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HR_ManagerDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>HR_ManagerDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Jobs.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Jobs.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="JobsTable.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>JobsTable.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HR_Staff.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HR_Staff.Designer.cs">
+      <DependentUpon>HR_Staff.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Jobs_Manager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Jobs_Manager.Designer.cs">
+      <DependentUpon>Jobs_Manager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Departments_Manager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Departments_Manager.Designer.cs">
+      <DependentUpon>Departments_Manager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login_Form.Designer.cs">
+      <DependentUpon>Login_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Add_Job.resx">
+      <DependentUpon>Add_Job.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View_Application.resx">
+      <DependentUpon>View_Application.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR_Applications.resx">
+      <DependentUpon>HR_Applications.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR_Interviews.resx">
+      <DependentUpon>HR_Interviews.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HR_Staff.resx">
+      <DependentUpon>HR_Staff.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Jobs_Manager.resx">
+      <DependentUpon>Jobs_Manager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Departments_Manager.resx">
+      <DependentUpon>Departments_Manager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login_Form.resx">
+      <DependentUpon>Login_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Departments.xsc">
+      <DependentUpon>Departments.xsd</DependentUpon>
+    </None>
+    <None Include="Departments.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Departments.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Departments.xss">
+      <DependentUpon>Departments.xsd</DependentUpon>
+    </None>
+    <None Include="HR_Applications_Table.xsc">
+      <DependentUpon>HR_Applications_Table.xsd</DependentUpon>
+    </None>
+    <None Include="HR_Applications_Table.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HR_Applications_Table.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="HR_Applications_Table.xss">
+      <DependentUpon>HR_Applications_Table.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet.xsc">
+      <DependentUpon>HR_ManagerDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HR_ManagerDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="HR_ManagerDataSet.xss">
+      <DependentUpon>HR_ManagerDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet1.xsc">
+      <DependentUpon>HR_ManagerDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HR_ManagerDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="HR_ManagerDataSet1.xss">
+      <DependentUpon>HR_ManagerDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet2.xsc">
+      <DependentUpon>HR_ManagerDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HR_ManagerDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="HR_ManagerDataSet2.xss">
+      <DependentUpon>HR_ManagerDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet3.xsc">
+      <DependentUpon>HR_ManagerDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HR_ManagerDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="HR_ManagerDataSet3.xss">
+      <DependentUpon>HR_ManagerDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet4.xsc">
+      <DependentUpon>HR_ManagerDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HR_ManagerDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="HR_ManagerDataSet4.xss">
+      <DependentUpon>HR_ManagerDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet5.xsc">
+      <DependentUpon>HR_ManagerDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="HR_ManagerDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>HR_ManagerDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="HR_ManagerDataSet5.xss">
+      <DependentUpon>HR_ManagerDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Jobs.xsc">
+      <DependentUpon>Jobs.xsd</DependentUpon>
+    </None>
+    <None Include="Jobs.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Jobs.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Jobs.xss">
+      <DependentUpon>Jobs.xsd</DependentUpon>
+    </None>
+    <None Include="JobsTable.xsc">
+      <DependentUpon>JobsTable.xsd</DependentUpon>
+    </None>
+    <None Include="JobsTable.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>JobsTable.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="JobsTable.xss">
+      <DependentUpon>JobsTable.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\laptop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\laptop %281%29.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

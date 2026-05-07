@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="HR_ManagerDataSet2" targetNamespace="http://tempuri.org/HR_ManagerDataSet2.xsd" xmlns:mstns="http://tempuri.org/HR_ManagerDataSet2.xsd" xmlns="http://tempuri.org/HR_ManagerDataSet2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="HR_ManagerConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="HR_ManagerConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.HR_Manager.Properties.Settings.GlobalReference.Default.HR_ManagerConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="HR_InterviewsTableAdapter" GeneratorDataComponentClassName="HR_InterviewsTableAdapter" Name="HR_Interviews" UserDataComponentName="HR_InterviewsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="HR_ManagerConnectionString (Settings)" DbObjectName="HR_Manager.dbo.HR_Interviews" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT Applicant_ID, Applicant_Name, Job_Title, Interviewer_Name, Feedback, IV_Status, Result, Interview_Date FROM dbo.HR_Interviews</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Applicant_ID" DataSetColumn="Applicant_ID" />
+              <Mapping SourceColumn="Applicant_Name" DataSetColumn="Applicant_Name" />
+              <Mapping SourceColumn="Job_Title" DataSetColumn="Job_Title" />
+              <Mapping SourceColumn="Interviewer_Name" DataSetColumn="Interviewer_Name" />
+              <Mapping SourceColumn="Feedback" DataSetColumn="Feedback" />
+              <Mapping SourceColumn="IV_Status" DataSetColumn="IV_Status" />
+              <Mapping SourceColumn="Result" DataSetColumn="Result" />
+              <Mapping SourceColumn="Interview_Date" DataSetColumn="Interview_Date" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="HR_ManagerDataSet2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="HR_ManagerDataSet2" msprop:Generator_DataSetName="HR_ManagerDataSet2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="HR_Interviews" msprop:Generator_RowEvHandlerName="HR_InterviewsRowChangeEventHandler" msprop:Generator_RowDeletedName="HR_InterviewsRowDeleted" msprop:Generator_RowDeletingName="HR_InterviewsRowDeleting" msprop:Generator_RowEvArgName="HR_InterviewsRowChangeEvent" msprop:Generator_TablePropName="HR_Interviews" msprop:Generator_RowChangedName="HR_InterviewsRowChanged" msprop:Generator_RowChangingName="HR_InterviewsRowChanging" msprop:Generator_TableClassName="HR_InterviewsDataTable" msprop:Generator_RowClassName="HR_InterviewsRow" msprop:Generator_TableVarName="tableHR_Interviews" msprop:Generator_UserTableName="HR_Interviews">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Applicant_ID" msprop:Generator_ColumnPropNameInRow="Applicant_ID" msprop:Generator_ColumnPropNameInTable="Applicant_IDColumn" msprop:Generator_ColumnVarNameInTable="columnApplicant_ID" msprop:Generator_UserColumnName="Applicant_ID" type="xs:int" />
+              <xs:element name="Applicant_Name" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Applicant_Name" msprop:Generator_ColumnPropNameInTable="Applicant_NameColumn" msprop:Generator_ColumnVarNameInTable="columnApplicant_Name" msprop:Generator_UserColumnName="Applicant_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="101" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Job_Title" msprop:Generator_ColumnPropNameInRow="Job_Title" msprop:Generator_ColumnPropNameInTable="Job_TitleColumn" msprop:Generator_ColumnVarNameInTable="columnJob_Title" msprop:Generator_UserColumnName="Job_Title" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Interviewer_Name" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Interviewer_Name" msprop:Generator_ColumnPropNameInTable="Interviewer_NameColumn" msprop:Generator_ColumnVarNameInTable="columnInterviewer_Name" msprop:Generator_UserColumnName="Interviewer_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="101" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Feedback" msprop:Generator_ColumnPropNameInRow="Feedback" msprop:Generator_ColumnPropNameInTable="FeedbackColumn" msprop:Generator_ColumnVarNameInTable="columnFeedback" msprop:Generator_UserColumnName="Feedback" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="2147483647" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="IV_Status" msprop:Generator_ColumnPropNameInRow="IV_Status" msprop:Generator_ColumnPropNameInTable="IV_StatusColumn" msprop:Generator_ColumnVarNameInTable="columnIV_Status" msprop:Generator_UserColumnName="IV_Status" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Result" msprop:Generator_ColumnPropNameInRow="Result" msprop:Generator_ColumnPropNameInTable="ResultColumn" msprop:Generator_ColumnVarNameInTable="columnResult" msprop:Generator_UserColumnName="Result" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Interview_Date" msprop:Generator_ColumnPropNameInRow="Interview_Date" msprop:Generator_ColumnPropNameInTable="Interview_DateColumn" msprop:Generator_ColumnVarNameInTable="columnInterview_Date" msprop:Generator_UserColumnName="Interview_Date" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
